@@ -12,18 +12,29 @@ Wat je terugkrijgt:
     3. Ritme: hoe sterk de zinslengte wisselt.
 
 Het script wijst aan en beslist niets. Een vondst kan terecht in de tekst staan.
+Wat de schrijver zelf nooit wil zien, leest het uit "## Vaste regels" in references/stem.md.
 De grenzen komen uit metingen op menselijke teksten, zie docs/onderzoek.md in de repo.
 Alleen de standaardbibliotheek van Python is nodig.
 """
+import pathlib
 import re
 import statistics
 import sys
 
+STEM = pathlib.Path(__file__).resolve().parents[1] / "references" / "stem.md"
+
+# Voorkeuren die per schrijver verschillen. Een regel gaat aan als het woord links onder
+# "## Vaste regels" in stem.md staat. Zonder stem.md staan ze uit.
+VASTE_REGELS = {
+    "puntkomma": r"(?<!&amp)(?<!&nbsp);(?=\s|$)",
+    "uitroepteken": r"!(?![\[=])",
+    "emoji": r"[\u2600-\u27bf\U0001F300-\U0001FAFF]",
+}
+
 # Elke regel: (naam, regex). Hoofdletters tellen niet mee, tenzij er (?-i:...) staat.
 # VONDSTEN meld je altijd. Ze komen in menselijke tekst bijna niet voor.
 VONDSTEN_ALGEMEEN = [
-    ("streepje (vaste regel)", r"—|(?<=\s)–(?=\s)|(?<=\w)\s--\s(?=\w)"),
-    ("puntkomma (vaste regel)", r"(?<!&amp)(?<!&nbsp);(?=\s|$)"),
+    ("gedachtestreepje", r"—|(?<=\s)–(?=\s)|(?<=\w)\s--\s(?=\w)"),
     ("vet label", r"^\s*(?:[-*•]|\d+[.)])?\s*\*\*[^*\n]{2,60}(?::\*\*|\*\*\s?:)"),
     ("emoji als opsommingsteken", r"^\s*[-*]?\s*[\u2705\u2714\u2728\u27a1\U0001F300-\U0001FAFF]"),
     ("nog in te vullen", r"\[(?!aanvullen)[^\]\n]{2,40}\](?!\()"),
@@ -119,6 +130,16 @@ NL_WOORDEN = {"de", "het", "een", "en", "van", "niet", "ik", "dat", "is", "je", 
 EN_WOORDEN = {"the", "a", "and", "of", "not", "i", "that", "is", "you", "we", "for", "with", "are", "to"}
 
 
+def lees_vaste_regels(pad=STEM):
+    """Geeft de vaste regels uit stem.md, of None als dat bestand er niet is."""
+    if not pad.exists():
+        return None
+    stem = pad.read_text(encoding="utf-8")
+    stuk = re.search(r"^## Vaste regels[ \t]*\n(.*?)(?=^## |\Z)", stem, flags=re.S | re.M)
+    regels = stuk.group(1).lower() if stuk else ""
+    return [woord for woord in VASTE_REGELS if woord in regels]
+
+
 def kies_taal(tekst):
     woorden = re.findall(r"[a-z]+", tekst.lower())
     nl = sum(w in NL_WOORDEN for w in woorden)
@@ -156,12 +177,13 @@ def zinnen(alinea):
     return [z for z in re.split(r"(?<=[.!?…])[\"”')]*\s+(?=[\"“'(]?[A-ZÀ-Ý0-9])", alinea) if z.split()]
 
 
-def controleer(tekst, taal=None):
+def controleer(tekst, taal=None, vaste_regels=()):
     """Geeft (taal, vondsten, dichtheid, ritme) terug."""
     taal = taal or kies_taal(tekst)
     schoon = maak_schoon(tekst)
+    eigen = [(f"{woord} (vaste regel)", VASTE_REGELS[woord]) for woord in vaste_regels]
     vondsten = []
-    for naam, patroon in VONDSTEN_ALGEMEEN + VONDSTEN[taal]:
+    for naam, patroon in VONDSTEN_ALGEMEEN + eigen + VONDSTEN[taal]:
         for m in re.finditer(patroon, schoon, flags=re.I | re.M):
             regel = schoon.count("\n", 0, m.start() + len(m.group(0)) - len(m.group(0).lstrip())) + 1
             start, eind = max(0, m.start() - 25), min(len(schoon), m.end() + 25)
@@ -185,6 +207,9 @@ def controleer(tekst, taal=None):
 
 
 def main():
+    # Oudere Python op Windows gebruikt een andere tekenset en loopt dan vast op emoji en streepjes.
+    sys.stdin.reconfigure(encoding="utf-8")
+    sys.stdout.reconfigure(encoding="utf-8")
     argumenten = sys.argv[1:]
     taal = None
     if "--taal" in argumenten:
@@ -199,7 +224,10 @@ def main():
         with open(argumenten[0], encoding="utf-8") as bestand:
             tekst = bestand.read()
 
-    taal, vondsten, dichtheid, ritme = controleer(tekst, taal)
+    vaste_regels = lees_vaste_regels()
+    taal, vondsten, dichtheid, ritme = controleer(tekst, taal, vaste_regels or ())
+    if vaste_regels is None:
+        print("Geen stem.md gevonden, dus alleen de algemene patronen zijn nagekeken.")
     print(f"Taal: {taal}. Vondsten: {len(vondsten)}.")
     for regel, naam, fragment in vondsten[:30]:
         print(f"  regel {regel}: {naam} | {fragment}")

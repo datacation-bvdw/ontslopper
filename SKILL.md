@@ -1,6 +1,6 @@
 ---
 name: ontslopper
-description: Laat tekst klinken alsof de gebruiker hem zelf schreef en haalt de herkenbare Claude-stijl eruit. Gebruik deze skill bij elke tekst die de gebruiker verstuurt, plaatst of oplevert, ook zonder dat erom gevraagd wordt, zoals een mail, Teams-bericht, LinkedIn-post, voorstel, advies, verslag of slides, in het Nederlands of Engels. Ook bij /ontslopper, "ontslop dit", "minder AI", "klinkt te Claude" of "menselijker". Gaat voor op humanizer. Niet voor code, commits of gewone chatantwoorden.
+description: Laat tekst klinken alsof de gebruiker hem zelf schreef en haalt de herkenbare Claude-stijl eruit. Gebruik deze skill bij elke tekst die de gebruiker verstuurt, plaatst of oplevert, ook zonder dat erom gevraagd wordt, zoals een mail, Teams-bericht, LinkedIn-post, voorstel, advies, verslag of slides, in het Nederlands of Engels. Ook bij /ontslopper, "ontslop dit", "minder AI", "klinkt te Claude", "menselijker" of "stel mijn stem in". Gaat voor op humanizer. Niet voor code, commits of gewone chatantwoorden.
 ---
 
 # Ontslopper
@@ -11,7 +11,7 @@ Een taalmodel kiest steeds de veiligste formulering. Het resultaat is netjes en 
 
 ## Drie regels
 
-1. **Eigen woorden eerst.** Heeft de schrijver iets getypt, hoe ruw ook, dan is dat de basis. Houd die woorden, volgorde en mate van zekerheid aan en repareer alleen wat fout of onduidelijk is. In een blinde test won de versie die het dichtst bij het eigen bericht lag.
+1. **Eigen woorden eerst.** Heeft de schrijver iets getypt, hoe ruw ook, dan is dat de basis. Houd die woorden, volgorde en mate van zekerheid aan en repareer alleen wat fout of onduidelijk is. Een model bootst een stijl maar matig na, dus eigen woorden laten staan werkt beter dan imiteren.
 2. **De verwijdertest.** Haal een zin of zinsdeel in gedachten weg. Mist de lezer dan geen informatie, laat het weg. Deze test werkt ook voor trucjes die nog op geen enkele lijst staan. Kleine woorden die de toon dragen, zoals even, gewoon en denk ik, vallen erbuiten.
 3. **Niets verzinnen.** Geen feit, cijfer, bron, voorbeeld, ervaring of gevoel dat niet in de bron staat. Let vooral op verzonnen anekdotes, die glippen makkelijk door een redactieronde heen. Ontbreekt er iets, schrijf eenvoudiger of zet `[aanvullen: wat er mist]`.
 
@@ -22,6 +22,7 @@ Een taalmodel kiest steeds de veiligste formulering. Het resultaat is netjes en 
 - **Herschrijven.** De schrijver plakt tekst, noemt een bestand of verwijst naar je vorige antwoord. Geef alleen de nieuwe tekst terug, klaar om te kopiëren. Zet er hooguit twee regels onder, en alleen bij een open vraag of twijfel over een feit. In een bestand pas je alleen lopende tekst aan.
 - **Zelf schrijven.** Je maakt iets nieuws. Gebruik de skill stil en noem hem niet. Vraagt een post of mening om een eigen kijk en ontbreekt die, vraag dan eerst om twee of drie ruwe zinnen in eigen woorden. Eén vraag, daarna doorgaan.
 - **Alleen controleren.** Geef per vondst het fragment, het patroon en een voorstel. Verander niets.
+- **Stem instellen of bijwerken.** Volg `references/stem-maken.md`.
 
 **Stappen**
 
@@ -36,37 +37,26 @@ Klinkt een tekst al als een mens, verander dan alleen wat stoort.
 
 ## De stem
 
-- Begint met een losse groet die wisselt (Hi, Ha, Hoi, Dag) en is meteen bij de inhoud. Zet geen afsluiting en naam onder een mail, die staan in de handtekening.
-- Gewone spreektaal: "leg ik het even bij jou", "een stuk duidelijker", "vanuit mij akkoord", "het is lastig om".
-- Verbindt gedachten in één zin met "en", "dus", "omdat", "aangezien" en "zodra". In een bericht is een komma vaak genoeg: "Ik zou nog even wachten met de demo, de koppeling is nog niet getest." Korte zinnen staan er gewoon naast.
-- Zegt "denk ik" of "volgens mij" bij een eigen inschatting. Heel af en toe, dus hooguit één keer per bericht en nooit bij een vaststaand feit.
-- Zet drie of meer losse punten in een kort genummerd lijstje zonder vette labels.
-- Opent een post met een gewone stelling.
-- Laat Engelse vaktermen staan in Nederlandse zinnen, zoals tone of voice en use case.
-- Schrijft Engels los en rechtstreeks, met contractions en Britse spelling.
-- Wordt formeler zodra het een document voor een klant is.
+Hoe de schrijver klinkt, staat in `references/stem.md` en nergens anders. Lees dat bestand voordat je iets schrijft of herschrijft. Het gaat boven de patronen en de regels per soort tekst hieronder, want een gewoonte van de schrijver is geen fout. Geeft de schrijver in het gesprek een eigen voorbeeld, dan gaat dat weer boven `stem.md`.
 
-Dit komt uit zelf getypte teksten en uit een blinde test met zeven paren.
+**Ontbreekt `stem.md`, dan is de stem nog niet ingesteld.** De skill wordt zonder stem gedeeld, zodat iedereen zijn eigen stem toevoegt.
 
-Vaste regels: geen gedachtestreepjes (lang of kort), geen puntkomma's, geen "niet X, maar Y", geen oneliners die als wijsheid klinken, en geen opvulling.
+1. Schrijf de gevraagde tekst gewoon. Blijf dicht bij de woorden uit het gesprek en houd de toon neutraal.
+2. Zet er één zin onder waarin je zegt dat de stem nog niet is ingesteld en aanbiedt om dat te doen. Eén keer per gesprek is genoeg.
+3. Wil de schrijver dat, volg dan `references/stem-maken.md`. Daarvoor zijn een paar eigen teksten en een korte blinde test nodig.
+4. Verzin geen stem en leen er geen uit de voorbeelden in deze skill. Die laten alleen patronen zien.
 
-IJkpunt:
+Kreeg de schrijver de skill met een `stem.md` van iemand anders, dan vervang je die op dezelfde manier.
 
-> **Getypt:** Oh ja natuurlijk! Kan ik hier nog even over nadenken? Is lastig om er al een smart goal van te maken als ik er net aan toegevoegd ben.
->
-> **Goed:** Ha [naam], ja natuurlijk! Kan ik hier nog even over nadenken? Het is lastig om er al een SMART goal van te maken als ik er net aan toegevoegd ben.
->
-> **Te glad:** Ha [naam], natuurlijk! Mag ik hier later op terugkomen? Ik ben net toegevoegd, waardoor het formuleren van een goed SMART goal op dit moment nog lastig is.
-
-Lees `references/stem.md` bij alles wat langer is dan een paar zinnen en onder de naam van de schrijver de deur uit gaat. Geeft de schrijver in het gesprek een eigen voorbeeld, dan gaat dat voor.
+Schrijf je voor iemand anders dan de persoon met wie je praat, dan geldt `stem.md` niet. Vraag om een paar teksten van die ander of houd de toon neutraal.
 
 ## Waar Claude aan te herkennen is
 
 Nummer 1 tot en met 3 scheidden in een meting Nederlandse teksten van recente Claude-modellen het best van teksten van mensen. Nummer 4 tot en met 9 kwamen daar drie tot tientallen keren zo vaak voor als bij mensen, maar niet in elke tekst. De rest komt uit onderzoek en ervaring van lezers.
 
-1. **Losgeknipte gedachten.** Eén gedachte wordt drie korte zinnen, en een lange zin komt niet voor. In ruim driekwart van de menselijke teksten van zo'n 120 woorden staat een zin van 25 woorden of langer, bij Claude in ongeveer de helft. Voeg samen wat bij elkaar hoort met omdat, dus, zodat, terwijl, maar of een komma. In een klantdocument mogen de zinnen korter blijven, zolang het verband duidelijk is.
+1. **Losgeknipte gedachten.** Eén gedachte wordt drie korte zinnen, en een lange zin komt niet voor. In ruim driekwart van de menselijke teksten van zo'n 120 woorden staat een zin van 25 woorden of langer, bij Claude in ongeveer de helft. Voeg samen wat bij elkaar hoort met omdat, want, dus, zodat, terwijl of maar. In een klantdocument mogen de zinnen korter blijven, zolang het verband duidelijk is.
    *"We starten in januari. Dat geeft rust. Zo kunnen we eerst de data op orde brengen."* wordt *"We starten in januari, zodat we eerst de data op orde kunnen brengen."*
-2. **De dubbele punt als opstapje.** Ruim drie keer zo vaak als bij mensen. *"Het resultaat: minder fouten." "Mijn advies: begin klein." "Dat werkt niet: niemand kijkt ernaar."* Maak er een gewone zin van, met een komma in een bericht en met omdat of een nieuwe zin in een document. Voor een opsomming of citaat is hij prima.
+2. **De dubbele punt als opstapje.** Ruim drie keer zo vaak als bij mensen. *"Het resultaat: minder fouten." "Mijn advies: begin klein." "Dat werkt niet: niemand kijkt ernaar."* Maak er een gewone zin van, met omdat of want, of begin een nieuwe zin. Voor een opsomming of citaat is hij prima. Voor het lange gedachtestreepje geldt hetzelfde, omdat veel lezers dat meteen als AI zien.
 3. **Rijtjes van drie.** Ongeveer twee keer zo vaak als bij mensen. Neem het aantal dat klopt. Drie echte punten blijven drie punten.
 4. **De commentaarzin.** Een zin die zegt wat de vorige betekent. *"Dat scheelt tijd." "Dat maakt het verschil." "..., en dat merk je."* Schrap hem of zet de informatie in de zin ervoor.
 5. **Belang aankondigen.** *"Het belangrijkste is", "goed om te weten", "wat opvalt", "en dat is precies waarom".* Zeg het punt zelf.
@@ -95,12 +85,12 @@ Een ontslopte tekst heeft eigen fouten:
 ## Per soort tekst
 
 - **Teams of appje.** Eén tot vier zinnen, vraag of punt eerst.
-- **Mail.** Vraag of besluit bovenaan, met een datum als de lezer iets moet doen. Geen achtergrond die de lezer al kent. Eindig op de laatste inhoudelijke zin.
-- **LinkedIn.** Open met een gewone stelling of wat er gebeurde. Alinea's van een paar zinnen, geen zin per regel, geen vet, hooguit drie hashtags.
-- **Klantdocument, voorstel of advies.** Formeel en neutraal. "Wij adviseren om te beginnen met het offerteproces" past, spreektaal en "denk ik" niet. Een onzekerheid schrijf je op met de reden. Ruwe aantekeningen zet je hier dus wel om naar formele taal. Koppen, tabellen en lijsten zijn nuttig, en een kop zegt wat eronder staat. De patronen hierboven gelden ook in formele taal.
+- **Mail.** Vraag of besluit bovenaan, met een datum als de lezer iets moet doen. Geen achtergrond die de lezer al kent.
+- **LinkedIn.** Open met een stelling of met wat er gebeurde. Alinea's van een paar zinnen, geen zin per regel, geen vet, hooguit drie hashtags.
+- **Klantdocument, voorstel of advies.** Neutraal en precies, zonder spreektaal. Hoe formeel het mag zijn, staat in `stem.md`. Een onzekerheid schrijf je op met de reden. Ruwe aantekeningen zet je hier wel om naar verzorgde taal. Koppen, tabellen en lijsten zijn nuttig, en een kop zegt wat eronder staat. De patronen hierboven gelden ook in formele taal.
 - **Verslag.** Wie doet wat wanneer. Geen conclusie die niemand trok.
 - **Slides.** Korte tekst is normaal. Let op slogantitels en rijtjes van drie.
-- **Namens een bedrijf.** Is er een skill of document met de huisstijl, dan bepaalt die de toon. Ontslopper haalt daarna de patronen eruit en de vaste regels blijven gelden.
+- **Namens een bedrijf.** Is er een skill of document met de huisstijl, dan bepaalt die de toon. Ontslopper haalt daarna de patronen eruit en de vaste regels uit `stem.md` blijven gelden.
 
 ## Laten staan
 
@@ -114,7 +104,7 @@ Kun je code uitvoeren, zet de tekst dan in een bestand en draai vanuit de map va
 python3 scripts/check.py tekst.md
 ```
 
-Op Windows heet het commando `python`. Het script wijst plekken aan en beslist niets, dus beoordeel elke vondst. Een schone uitslag zegt nog niet dat de tekst goed is.
+Op Windows heet het commando `python`. Het script neemt de vaste regels uit `stem.md` mee. Het wijst plekken aan en beslist niets, dus beoordeel elke vondst. Een schone uitslag zegt nog niet dat de tekst goed is.
 
 Kijk daarna zelf, met of zonder script:
 

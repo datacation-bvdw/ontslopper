@@ -86,6 +86,7 @@ Het script mist dus meer dan de helft en slaat bij één op de tien menselijke t
 - Er was geen verzameling met Nederlandse mails, LinkedIn-posts of adviesdocumenten van mensen. Een deel van de verschillen kan door de soort tekst komen.
 - Claude Opus 5.6 kwam op 21 december 2026 uit. De metingen gaan over 5.5 en 4.5.
 - Beeldspraak en adviesclichés zijn niet gemeten, omdat er geen strategiedocumenten in de verzameling zitten. Die lijsten zijn op ervaring gebaseerd.
-- De stem rust op een handvol teksten en zeven keuzes van één schrijver. Dat is genoeg voor een richting en te weinig voor zekerheid.
+- De aanpak om een stem in te stellen is met één schrijver uitgeprobeerd, met een handvol teksten en zeven paren. Dat is genoeg voor een richting en te weinig voor zekerheid.
+- De skill is niet vergeleken met Claude zonder skill. Daarvoor zijn losse Claude-instanties nodig die de regels niet kennen.
 - De skill is niet getest op AI-detectoren, en langs een detector komen is geen doel.
 - De alinea-indeling van de websites en kranten was niet bewaard, dus die rij is alleen met recensies te vergelijken.

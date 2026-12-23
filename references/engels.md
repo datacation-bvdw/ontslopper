@@ -4,13 +4,13 @@ Lees dit bij Engelse tekst. De werkwijze en de drie regels uit SKILL.md blijven 
 
 ## Toon in het Engels
 
-Gewone woorden, weinig idioom, Britse spelling (summarise, organisation, colour). Mails, berichten en posts zijn los en rechtstreeks, met contractions en korte vragen. "Could you send me the photos?" won het in een blinde test van "I would appreciate it if you could share the photos". Een Engels klantdocument is formeler, zonder contractions. De schrijver is een Nederlander die goed Engels schrijft, dus kies "use" boven "leverage" en "help" boven "facilitate". Maak er geen Amerikaanse verkooptoon van.
+De toon komt uit `stem.md`. Staat daar niets over Engels, kies dan gewone woorden en weinig idioom, dus "use" boven "leverage" en "help" boven "facilitate". Volg de spelling die de schrijver zelf gebruikt, Brits of Amerikaans. Contractions passen in mails, berichten en posts, en meestal niet in een formeel document.
 
-> **Typed:** We came together with 3 whiteboards in total and wrote down some of the things we think help improve the company.
+> **Typed:** we ran the demo twice and it crashed both times so lets move it to next week when the login is fixed
 >
-> **Good:** We filled three whiteboards with things we think would help improve the company.
+> **Good:** We ran the demo twice and it crashed both times, so let's move it to next week when the login is fixed.
 >
-> **Too smooth:** Our session surfaced a rich set of insights across three whiteboards, highlighting where we can truly move the needle.
+> **Too smooth:** Following two unsuccessful demo runs, we recommend rescheduling to next week, ensuring the login is fully resolved beforehand.
 
 ## Zes gewoontes van Claude
 
@@ -36,7 +36,7 @@ Kijk hiernaar als er meer in dezelfde alinea staan, vooral bij tekst uit ChatGPT
 - Omwegen voor is en has: serves as, stands as, boasts, features
 - Vage bronnen: studies show, experts agree, industry reports
 - Mailformules: I hope this email finds you well, please don't hesitate to, I wanted to reach out, circle back, touch base
-- Streepjes. Altijd weg, kort en lang
+- Streepjes. Weg, tenzij de schrijver ze zelf gebruikt
 
 ## AI-advies in het Engels
 

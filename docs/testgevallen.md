@@ -1,6 +1,6 @@
 # Testgevallen
 
-Twee teksten van Claude, herschreven volgens de skill. De herschrijver kende de regels, dus dit laat zien wat de skill bedoelt en is geen onafhankelijke test.
+Twee teksten van Claude, herschreven volgens de skill. De herschrijver kende de regels, dus dit laat zien wat de skill bedoelt en is geen onafhankelijke test. De teksten zijn neutraal gehouden. Met een eigen `stem.md` wijkt de uitkomst af.
 
 ## 1. LinkedIn-post
 
@@ -36,7 +36,7 @@ Bron: humanizer-lists, Claude Opus 5.5. Plaats en organisatie zijn weggelaten.
 > 
 > 1. Begin met de stukken waar het meest naar gevraagd wordt. Bij ons waren dat de bouwvergunningen, en daardoor zagen we snel resultaat.
 > 2. Plan meer tijd voor de metadata dan voor het scannen. Zonder goede beschrijving vindt niemand een scan terug.
-> 3. Betrek de medewerkers van de studiezaal vanaf het begin, zij weten waar bezoekers naar zoeken en hoe ze dat doen.
+> 3. Betrek de medewerkers van de studiezaal vanaf het begin, omdat zij weten waar bezoekers naar zoeken en hoe ze dat doen.
 > 
 > Dank aan het team van zeven en onze externe scanpartner, die hier twee jaar aan hebben gewerkt. Werk je bij een gemeente of archief en sta je voor zo'n klus, dan wissel ik graag ervaringen uit.
 > 

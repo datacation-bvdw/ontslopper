@@ -1,5 +1,14 @@
 # Wijzigingen
 
+## 2.2.0, 23 december 2026
+
+- De stem staat alleen nog in `references/stem.md`. Dat bestand zit niet in de repo en niet in de algemene versie.
+- Ontbreekt `stem.md`, dan stelt de skill voor om een eigen stem in te stellen. De stappen en het sjabloon staan in `references/stem-maken.md`.
+- Het controlescript leest de vaste regels uit `stem.md`. Puntkomma's, uitroeptekens en emoji zijn daardoor een eigen keuze.
+- `bouw_skill.py` maakt een algemene versie, en met `--met-stem` een persoonlijke.
+- De persoonlijke uitslag van de blinde test is weggehaald, de methode staat in `stem-maken.md`.
+- Het controlescript loopt op Windows niet meer vast op emoji en streepjes.
+
 ## 2.1.0, 23 december 2026
 
 - Namen van personen en bedrijven weggehaald, zodat de skill te delen is.
