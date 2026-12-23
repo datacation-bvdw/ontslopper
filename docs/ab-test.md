@@ -1,6 +1,6 @@
 # Blinde A/B-test
 
-23 december 2026. Elk paar had dezelfde inhoud en verschilde op één punt. De volgorde kwam uit een loting en Bert wist niet welke versie bij welke regel hoorde.
+23 december 2026. Elk paar had dezelfde inhoud en verschilde op één punt. De volgorde kwam uit een loting en de schrijver wist niet welke versie bij welke regel hoorde.
 
 | Nr | Soort | Verschil | Keuze | Opmerking |
 |---|---|---|---|---|

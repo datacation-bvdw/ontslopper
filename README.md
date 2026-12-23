@@ -1,6 +1,6 @@
 # Ontslopper
 
-Een skill voor Claude die tekst laat klinken alsof Bert hem zelf schreef. Hij werkt voor Nederlands en Engels, bij herschrijven en bij nieuwe tekst.
+Een skill voor Claude die tekst laat klinken alsof je hem zelf schreef. Hij werkt voor Nederlands en Engels, bij herschrijven en bij nieuwe tekst.
 
 ## Gebruiken
 
@@ -15,19 +15,19 @@ Een skill voor Claude die tekst laat klinken alsof Bert hem zelf schreef. Hij we
 **Alleen Claude Code op Windows.** Open PowerShell en draai:
 
 ```powershell
-git clone https://github.com/datacation-bvdw/ontslopper "$env:USERPROFILE\.claude\skills\ontslopper"
+git clone <adres van deze repo> "$env:USERPROFILE\.claude\skills\ontslopper"
 ```
 
 De repo is privé, dus je moet op je laptop bij GitHub ingelogd zijn. Bijwerken doe je later met `git pull` in die map. Een skill die alleen in Claude Code staat, komt niet in je Claude-account terecht. Kies daarom bij voorkeur de eerste route.
 
-**Datacation AI Hub.** Upload de map als skill. `SKILL.md` en `references/` zijn gewone tekst. Het controlescript doet alleen mee als de agent Python kan draaien. Dit is nog niet getest in de AI Hub.
+**LibreChat.** Upload de map als skill. `SKILL.md` en `references/` zijn gewone tekst. Het controlescript doet alleen mee als de agent Python kan draaien. Dit is nog niet getest.
 
 ## Wat zit erin
 
 | Bestand | Inhoud |
 |---|---|
 | `SKILL.md` | werkwijze, stem in het kort, dertien patronen, regels per soort tekst |
-| `references/stem-bert.md` | eigen teksten, uitslag van de blinde test, voorbeelden naast elkaar |
+| `references/stem.md` | eigen teksten, uitslag van de blinde test, voorbeelden naast elkaar |
 | `references/patronen.md` | alle patronen met voorbeeld, clichés uit AI-advies, consultanttaal, klassieke lijst |
 | `references/engels.md` | hetzelfde voor Engels |
 | `scripts/check.py` | wijst verdachte plekken aan en meet het ritme |
@@ -45,9 +45,9 @@ python scripts/check.py tekst.md
 
 Het script heeft alleen Python nodig, zonder extra pakketten. Bovenin `check.py` staan de regels als leesbare lijst. Een patroon toevoegen is één regel met een naam en een reguliere expressie, en daarna `python tests/test_check.py` draaien.
 
-## Delen met een collega
+## Zelf overnemen
 
-De stem in `SKILL.md` en `references/stem-bert.md` is van Bert. Een collega vervangt die twee stukken door eigen teksten en keuzes. De rest is voor iedereen bruikbaar.
+Twee stukken horen bij één schrijver: het kopje "De stem" in `SKILL.md` en het bestand `references/stem.md`. Vervang die door je eigen teksten en keuzes, bijvoorbeeld door Claude een paar blinde A/B-paren te laten maken zoals in `docs/ab-test.md`. De rest is voor iedereen bruikbaar.
 
 ## Dank aan
 

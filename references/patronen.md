@@ -93,10 +93,10 @@ Fundament, ruggengraat, motor, kompas, sleutel, brug, spiegel, landen, schuren, 
 "Dat betekent niet dat", "je zou kunnen denken dat", "begrijp me niet verkeerd", als niemand dat beweerde. Schrap de verdediging en houd de bewering.
 
 ### Vage autoriteit
-"Onderzoek toont aan", "experts zeggen", "steeds meer bedrijven". Noem de bron als die er is. Anders wordt het een mening van Bert of een open vraag aan hem.
+"Onderzoek toont aan", "experts zeggen", "steeds meer bedrijven". Noem de bron als die er is. Anders wordt het een eigen mening of een open vraag aan de schrijver.
 
 ### Alles in evenwicht
-Elke uitspraak krijgt direct een nuance of een "aan de andere kant". Heeft Bert een standpunt, laat het staan. Een echt voorbehoud noem je één keer, op de plek waar het geldt.
+Elke uitspraak krijgt direct een nuance of een "aan de andere kant". Heeft de schrijver een standpunt, laat het staan. Een echt voorbehoud noem je één keer, op de plek waar het geldt.
 
 ### Alles compleet
 Claude noemt elk geval. Een mens noemt wat voor deze lezer telt. Laat uitzonderingen weg die de lezer niet raken, tenzij het om geld, veiligheid of afspraken gaat.

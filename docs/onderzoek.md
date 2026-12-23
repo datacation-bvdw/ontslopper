@@ -8,7 +8,7 @@ Stand van 23 december 2026.
 2. **Korte zinnen schrijven is het verkeerde advies.** Claude schrijft al te korte en te gelijke zinnen. De skill vraagt nu om gedachten te verbinden.
 3. **De dubbele punt nam de plek van het gedachtestreepje in.** Het lange streepje kwam in de Nederlandse Claude-teksten niet één keer voor.
 4. **Eerst schrijven, dan controleren.** Een verbodslijst vooraf leidt tot vervangende trucjes.
-5. **Berts eigen woorden zijn de basis.** Modellen bootsen een persoonlijke stijl maar matig na, dus zoveel mogelijk van zijn eigen zin laten staan werkt beter dan imiteren.
+5. **De eigen woorden van de schrijver zijn de basis.** Modellen bootsen een persoonlijke stijl maar matig na, dus zoveel mogelijk van de eigen zin laten staan werkt beter dan imiteren.
 
 ## Eigen meting op Nederlandse tekst
 
@@ -86,6 +86,6 @@ Het script mist dus meer dan de helft en slaat bij één op de tien menselijke t
 - Er was geen verzameling met Nederlandse mails, LinkedIn-posts of adviesdocumenten van mensen. Een deel van de verschillen kan door de soort tekst komen.
 - Claude Opus 5.6 kwam op 21 december 2026 uit. De metingen gaan over 5.5 en 4.5.
 - Beeldspraak en adviesclichés zijn niet gemeten, omdat er geen strategiedocumenten in de verzameling zitten. Die lijsten zijn op ervaring gebaseerd.
-- De stem van Bert rust op een handvol teksten en zeven keuzes. Dat is genoeg voor een richting en te weinig voor zekerheid.
+- De stem rust op een handvol teksten en zeven keuzes van één schrijver. Dat is genoeg voor een richting en te weinig voor zekerheid.
 - De skill is niet getest op AI-detectoren, en langs een detector komen is geen doel.
 - De alinea-indeling van de websites en kranten was niet bewaard, dus die rij is alleen met recensies te vergelijken.

@@ -4,13 +4,13 @@ Twee teksten van Claude, herschreven volgens de skill. De herschrijver kende de 
 
 ## 1. LinkedIn-post
 
-Bron: humanizer-lists, Claude Opus 5.5.
+Bron: humanizer-lists, Claude Opus 5.5. Plaats en organisatie zijn weggelaten.
 
 **Voor**
 
-> Na twee jaar werk kan ik met trots zeggen: ons digitaliseringsproject bij de gemeente Deventer is afgerond.
+> Na twee jaar werk kan ik met trots zeggen: ons digitaliseringsproject bij de gemeente [plaats] is afgerond.
 > 
-> Ruim 1,4 miljoen pagina's uit het stadsarchief zijn gedigitaliseerd. Het gaat om bouwvergunningen uit de periode 1900-1990, raadsnotulen en de bevolkingsregisters. Alles is nu online te doorzoeken via de website van Collectie Overijssel.
+> Ruim 1,4 miljoen pagina's uit het stadsarchief zijn gedigitaliseerd. Het gaat om bouwvergunningen uit de periode 1900-1990, raadsnotulen en de bevolkingsregisters. Alles is nu online te doorzoeken via de website van [archiefdienst].
 > 
 > Het effect merken we direct: het aantal aanvragen voor bouwdossiers is met 60% gedaald. Mensen vinden zelf wat ze zoeken, wanneer het hen uitkomt.
 > 
@@ -30,7 +30,7 @@ Bron: humanizer-lists, Claude Opus 5.5.
 
 **Na**
 
-> Na twee jaar is ons digitaliseringsproject bij de gemeente Deventer klaar. Ruim 1,4 miljoen pagina's uit het stadsarchief staan online op de website van Collectie Overijssel, waaronder bouwvergunningen uit de periode 1900-1990, raadsnotulen en de bevolkingsregisters. Het aantal aanvragen voor bouwdossiers is met 60% gedaald, omdat mensen nu zelf vinden wat ze zoeken.
+> Na twee jaar is ons digitaliseringsproject bij de gemeente [plaats] klaar. Ruim 1,4 miljoen pagina's uit het stadsarchief staan online op de website van [archiefdienst], waaronder bouwvergunningen uit de periode 1900-1990, raadsnotulen en de bevolkingsregisters. Het aantal aanvragen voor bouwdossiers is met 60% gedaald, omdat mensen nu zelf vinden wat ze zoeken.
 > 
 > Voor collega's die aan zoiets beginnen:
 > 

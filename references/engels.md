@@ -2,11 +2,11 @@
 
 Lees dit bij Engelse tekst. De werkwijze en de drie regels uit SKILL.md blijven gelden.
 
-## Toon van Bert in het Engels
+## Toon in het Engels
 
-Gewone woorden, weinig idioom, Britse spelling (summarise, organisation, colour). In mails, berichten en posts schrijft hij los en rechtstreeks, met contractions en korte vragen. "Could you send me the photos?" won het in een blinde test van "I would appreciate it if you could share the photos". Een Engels klantdocument is formeler, zonder contractions. Hij is een Nederlander die goed Engels schrijft, dus kies "use" boven "leverage" en "help" boven "facilitate". Maak er geen Amerikaanse verkooptoon van.
+Gewone woorden, weinig idioom, Britse spelling (summarise, organisation, colour). Mails, berichten en posts zijn los en rechtstreeks, met contractions en korte vragen. "Could you send me the photos?" won het in een blinde test van "I would appreciate it if you could share the photos". Een Engels klantdocument is formeler, zonder contractions. De schrijver is een Nederlander die goed Engels schrijft, dus kies "use" boven "leverage" en "help" boven "facilitate". Maak er geen Amerikaanse verkooptoon van.
 
-> **Bert typed:** We came together with 3 whiteboards in total and wrote down some of the things we think help improve the company.
+> **Typed:** We came together with 3 whiteboards in total and wrote down some of the things we think help improve the company.
 >
 > **Good:** We filled three whiteboards with things we think would help improve the company.
 >
@@ -36,7 +36,7 @@ Kijk hiernaar als er meer in dezelfde alinea staan, vooral bij tekst uit ChatGPT
 - Omwegen voor is en has: serves as, stands as, boasts, features
 - Vage bronnen: studies show, experts agree, industry reports
 - Mailformules: I hope this email finds you well, please don't hesitate to, I wanted to reach out, circle back, touch base
-- Streepjes. Voor Bert altijd weg, kort en lang
+- Streepjes. Altijd weg, kort en lang
 
 ## AI-advies in het Engels
 
@@ -46,6 +46,6 @@ AI won't replace you, but someone using it will. Start small, scale fast. People
 
 > **Claude:** Here's the thing about AI adoption: it's not a technology problem, it's a people problem. The teams that succeed don't just roll out tools. They invest in habits, trust, and ownership. That's what makes the difference.
 >
-> **Good:** AI rollouts tend to work in teams that put time into habits, trust and clear ownership. `[aanvullen: een voorbeeld dat Bert zelf heeft gezien]`
+> **Good:** AI rollouts tend to work in teams that put time into habits, trust and clear ownership. `[aanvullen: een eigen voorbeeld]`
 
-De eerste versie bevat vijf patronen en geen enkel feit. Zonder voorbeeld van Bert blijft ook de nette versie algemeen, dus vraag erom.
+De eerste versie bevat vijf patronen en geen enkel feit. Zonder eigen voorbeeld blijft ook de nette versie algemeen, dus vraag erom.
